@@ -375,6 +375,17 @@ h1 em {
   cursor: pointer;
   font-family: inherit;
 }
+.booking-form .button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.booking-form [aria-invalid="true"] {
+  border-color: #c0392b;
+}
+.booking-form .field-error {
+  color: #c0392b;
+  font-size: 0.8rem;
+}
 @media (max-width: 700px) {
   .header-inner {
     min-height: 75px;
