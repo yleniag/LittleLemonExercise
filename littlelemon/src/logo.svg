@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 58" role="img" aria-labelledby="title">
+  <title id="title">Little Lemon</title>
+  <path d="M11 24C15 12 33 9 44 17c10 8 8 25-4 32C28 56 10 50 7 39c-2-5 0-10 4-15Z" fill="#f4ce14"/>
+  <path d="M30 14c1-8 7-12 15-11-1 7-6 12-15 11Z" fill="#495e57"/>
+  <path d="M10 28C8 36 13 43 20 46" fill="none" stroke="#d5ae0a" stroke-linecap="round" stroke-width="2"/>
+  <text x="57" y="39" fill="#293b35" font-family="Georgia, serif" font-size="29" font-weight="bold" letter-spacing="-1">Little Lemon</text>
+</svg>
